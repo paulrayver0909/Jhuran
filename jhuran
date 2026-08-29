@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Letter for Ading Jhuran</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: #eef5f8;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #243746;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+  }
+  .letter {
+    width: min(820px, 100%);
+    background: #fff;
+    padding: 58px 68px;
+    border: 1px solid #d8e4e9;
+    border-radius: 18px;
+    box-shadow: 0 15px 45px rgba(44, 72, 85, .14);
+    position: relative;
+    overflow: hidden;
+  }
+  .letter::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 9px;
+    background: linear-gradient(90deg, #7fb5c8, #d9b56d, #7fb5c8);
+  }
+  .decor {
+    text-align: center;
+    font-size: 25px;
+    letter-spacing: 10px;
+    color: #b08a45;
+    margin-bottom: 14px;
+  }
+  h1 {
+    text-align: center;
+    color: #315d70;
+    font-size: 31px;
+    margin: 0 0 6px;
+  }
+  .subtitle {
+    text-align: center;
+    color: #8a9aa3;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 38px;
+  }
+  p {
+    font-size: 17px;
+    line-height: 1.75;
+    margin: 0 0 18px;
+  }
+  .highlight {
+    background: #f1f8fa;
+    border-left: 5px solid #7fb5c8;
+    padding: 18px 20px;
+    margin: 25px 0;
+    border-radius: 0 10px 10px 0;
+    font-style: italic;
+  }
+  .highlight strong { color: #315d70; }
+  .closing {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 19px;
+    color: #315d70;
+    font-weight: bold;
+  }
+  .signature {
+    margin-top: 28px;
+    text-align: right;
+    font-size: 17px;
+  }
+  @media (max-width: 600px) {
+    .letter { padding: 42px 28px; }
+    h1 { font-size: 26px; }
+    p { font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+<main class="letter">
+  <div class="decor">✦ ♡ ✦</div>
+  <h1>Dear Ading Jhuran,</h1>
+  <div class="subtitle">A special message on your baptism</div>
+
+  <p>Congratulations sa baptism mo! 🤍</p>
+
+  <p>
+    Today is such a special and meaningful day kasi gumawa ka ng isang
+    napakahalagang decision—ang i-dedicate ang buhay mo kay Jehovah.
+    We are very happy and proud of you sa step na ginawa mo ngayon.
+  </p>
+
+  <p>
+    Ading Jhuran, habang patuloy kang lumalaki at nagse-serve kay Jehovah,
+    sana lagi mong maalala kung gaano ka niya kamahal at kung gaano siya
+    ka-willing na tulungan ka. Continue praying to Jehovah, studying his Word,
+    attending meetings, and applying what you learn. Kapag may mga challenges
+    or problems na dumating, huwag kang susuko. Always trust Jehovah and
+    remember that he will give you the strength you need.
+  </p>
+
+  <div class="highlight">
+    And always remember, <strong>if you ever need help, I'm always here for you
+    no matter what.</strong> Kahit anong problema or pagsubok ang harapin mo,
+    you can always come to me. You don't have to face everything alone.
+    I may not always have the perfect words or solution, but I will always be
+    here to listen, support you, and remind you that you are loved.
+  </div>
+
+  <p>
+    Sana habang tumatagal, mas lalo pang lumalim ang love mo kay Jehovah.
+    Keep serving him with a happy heart and always do your best to make him proud.
+    Hindi man laging madali ang journey, magiging worth it ang bawat effort mo
+    dahil ginagawa mo ito para kay Jehovah.
+  </p>
+
+  <p>
+    We are so happy to witness this beautiful moment in your life.
+    May Jehovah continue to guide, protect, and bless you as you grow spiritually.
+  </p>
+
+  <p class="closing">
+    Congratulations again, Ading Jhuran! 🎉🤍<br>
+    Keep your faith strong, keep praying, and always stay close to Jehovah.
+  </p>
+
+  <p class="closing">We love you and we’re so proud of you! 💙</p>
+
+
+</main>
+</body>
+</html>
